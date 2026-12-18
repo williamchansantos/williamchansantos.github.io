@@ -1,17 +1,12 @@
 ---
 title: "Solving a Maze with Q-Learning and a Deep Q-Network"
-excerpt: "ECE 653 course project, University of Miami<br/>Two reinforcement learning agents that learn the shortest route through a maze, one with a table and one with a neural network, and a study of when each one fails.<br/><img src='/images/projects/rl-maze/value-maps.png' alt='Learned value of every maze cell for both agents' style='max-width:420px;width:100%;margin-top:0.5em'>"
+excerpt: "ECE 653 course project, University of Miami<br/>Two reinforcement learning agents that learn the shortest route through a maze, one with a table and one with a neural network, and a study of when each one fails.<br/><img src='/images/projects/rl-maze/trained-q-learning.png' alt='The trained Q-Learning agent reaching the goal in 8 moves' style='max-width:420px;width:100%;margin-top:0.5em'>"
 collection: projects
 permalink: /projects/rl-maze/
 ---
 
 **ECE 653: Neural Networks** · University of Miami · Prof. Mingzhe Chen<br>
-Individual project · [Code on GitHub](https://github.com/williamchansantos/rlmaze)
-
-<figure>
-  <img src="/images/projects/rl-maze/value-maps.png" alt="Learned value and chosen move in every cell for both agents, next to the exact solution" style="max-width:760px">
-  <figcaption>What each agent learned in one training run, next to the exact solution. Numbers are the estimated future return from each cell and arrows are the move the agent would choose. Dashed cells are the ones where that move is not on a shortest path.</figcaption>
-</figure>
+Individual project
 
 ## Overview
 
